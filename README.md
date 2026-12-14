@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Subhasree293/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Subhasree293/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0217-contains-duplicate](https://github.com/Subhasree293/Leetcode/tree/master/0217-contains-duplicate) |
 | [2942-find-words-containing-character](https://github.com/Subhasree293/Leetcode/tree/master/2942-find-words-containing-character) |
 ## String
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Subhasree293/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Subhasree293/Leetcode/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/Subhasree293/Leetcode/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Subhasree293/Leetcode/tree/master/0217-contains-duplicate) |
 ## String Matching
 |  |
 | ------- |
