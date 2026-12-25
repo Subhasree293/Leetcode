@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Subhasree293/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Subhasree293/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Subhasree293/Leetcode/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Subhasree293/Leetcode/tree/master/0070-climbing-stairs) |
 | [3871-count-commas-in-range-ii](https://github.com/Subhasree293/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 ## Hash Table
 |  |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Subhasree293/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Subhasree293/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Subhasree293/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
 |  |
@@ -159,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Subhasree293/Leetcode/tree/master/0011-container-with-most-water) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Subhasree293/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
