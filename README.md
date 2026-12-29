@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Subhasree293/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Subhasree293/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Subhasree293/Leetcode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Subhasree293/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Subhasree293/Leetcode/tree/master/0070-climbing-stairs) |
 | [3871-count-commas-in-range-ii](https://github.com/Subhasree293/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 ## Hash Table
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Subhasree293/Leetcode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Subhasree293/Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## Sorting
 |  |
@@ -174,4 +176,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Subhasree293/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Subhasree293/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
