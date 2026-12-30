@@ -1,4 +1,5 @@
-class Solution(object):
+
+class Solution:
     def searchInsert(self, nums, target):
         left = 0
         right = len(nums) - 1
