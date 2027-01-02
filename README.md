@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Subhasree293/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Subhasree293/Leetcode/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/Subhasree293/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Subhasree293/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Subhasree293/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Subhasree293/Leetcode/tree/master/0088-merge-sorted-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Subhasree293/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Subhasree293/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Subhasree293/Leetcode/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/Subhasree293/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Subhasree293/Leetcode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Subhasree293/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Subhasree293/Leetcode/tree/master/0069-sqrtx) |
@@ -186,4 +188,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Subhasree293/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Subhasree293/Leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
